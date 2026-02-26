@@ -1,0 +1,592 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlanCat - Modern Government Planning Software</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body class="bg-[#FCFCFA] text-slate-900 flex flex-col min-h-screen overflow-x-hidden [font-family:'Inter',sans-serif]">
+
+  <!-- Announcement Banner (Top Header) -->
+  <div class="w-full bg-slate-900 text-slate-100 text-xs sm:text-sm font-medium py-2.5 px-4 flex items-center justify-center gap-2 relative z-[60]">
+    <span class="flex items-center gap-1.5 tracking-tight">
+        <iconify-icon icon="solar:star-fall-linear" class="text-orange-400 text-base"></iconify-icon>
+        Introducing PlanCat AI Review Assistant — <span class="hover:text-white transition-colors">Coming Soon</span>
+    </span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="w-full sticky top-0 z-50 bg-[#FCFCFA]/80 backdrop-blur-md border-b border-slate-200/60">
+    <div class="md:px-12 flex w-full max-w-[90rem] mx-auto py-4 px-6 items-center justify-between">
+      <!-- Cat Logo -->
+      <a href="/" class="flex items-center gap-2.5 text-slate-900 group cursor-pointer">
+        <!-- <div class="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center text-white shadow-sm group-hover:bg-orange-600 transition-colors">
+          <iconify-icon icon="solar:cat-linear" class="text-xl"></iconify-icon>
+        </div> -->
+        <div class="flex items-center">
+          <img src="plancat-logo.png" alt="PlanCat Logo" class="h-10 w-auto">
+        </div>
+        <span class="text-xl font-medium tracking-tight">PlanCat</span>
+      </a>
+
+      <!-- Header Links -->
+      <nav class="hidden md:flex gap-8 items-center">
+        <a href="mailto:zach@plancat.io" class="px-6 py-2 rounded-full border border-slate-200 text-slate-600 hover:border-orange-500 hover:text-orange-500 transition-colors text-sm font-medium bg-white shadow-sm tracking-tight">Contact</a>
+      </nav>
+      
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden text-slate-900 flex items-center justify-center hover:text-orange-500 transition-colors">
+        <iconify-icon icon="solar:hamburger-menu-linear" class="text-3xl"></iconify-icon>
+      </button>
+    </div>
+  </header>
+  
+  <!-- Hero Section -->
+  <main class="flex-grow flex flex-col md:pt-24 text-center z-10 pt-16 pr-6 pl-6 relative items-center justify-start">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-50 border border-orange-100 text-orange-600 font-normal text-sm mb-8 shadow-sm">
+          <iconify-icon icon="solar:stars-linear" class="text-base"></iconify-icon>
+          Built to replace TRAKit, Accela, &amp; other legacy systems
+      </div>
+
+      <h1 class="text-5xl md:text-7xl font-medium tracking-tighter leading-tight text-slate-900 max-w-6xl mb-10">
+          Modern City Software <br class="hidden md:block">
+          <span class="text-orange-500">Without the Legacy Headaches</span>
+      </h1>
+
+      <p class="text-xl md:text-2xl text-slate-600 max-w-3xl mb-14 font-normal leading-relaxed">
+          PlanCat is the all-in-one operating system for modern cities. Manage permits, zoning, and compliance with a platform your team will actually love to use
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-5 mb-6 w-full sm:w-auto">
+          <a href="mailto:zach@plancat.io" class="px-10 py-5 rounded-full bg-orange-500 text-white font-medium text-lg hover:bg-orange-600 transition-all shadow-xl shadow-orange-500/20 flex justify-center items-center gap-2 cursor-pointer">
+              <iconify-icon icon="solar:letter-linear" class="text-xl"></iconify-icon>
+              Book A Demo
+          </a>
+      </div>
+  </main>
+
+  <!-- Bottom "Cards" Section -->
+  <div class="relative w-full pt-20 pb-20 flex items-end justify-center min-h-[32rem]">
+    <div class="bg-gradient-to-t from-orange-100/50 to-transparent w-full h-[90%] absolute bottom-0 left-0"></div>
+    <div class="absolute bottom-0 left-[-10%] w-[120%] h-[18rem] bg-white rounded-t-[100%] shadow-[0_-1.25rem_3.75rem_-1rem_rgba(249,115,22,0.1)] border-t border-orange-100/50"></div>
+
+    <!-- Background Decorative Icons Scattered -->
+    <div class="absolute top-10 left-[15%] text-orange-200 hidden lg:block opacity-60">
+      <iconify-icon icon="solar:cloud-linear" class="text-[5rem]"></iconify-icon>
+    </div>
+    <div class="absolute top-24 right-[15%] text-orange-200 hidden lg:block opacity-60">
+      <iconify-icon icon="solar:cloud-linear" class="text-[8rem]"></iconify-icon>
+    </div>
+    <div class="absolute top-32 left-[8%] text-orange-200 hidden lg:block opacity-40">
+      <iconify-icon icon="solar:map-linear" class="text-[4rem] transform -rotate-12"></iconify-icon>
+    </div>
+    <div class="absolute top-16 right-[28%] text-orange-200 hidden lg:block opacity-30">
+      <iconify-icon icon="solar:checklist-minimalistic-linear" class="text-[3.5rem] transform rotate-12"></iconify-icon>
+    </div>
+    <div class="absolute top-20 right-[8%] text-orange-300 hidden lg:block opacity-30">
+      <iconify-icon icon="solar:paw-linear" class="text-[5rem] transform rotate-45"></iconify-icon>
+    </div>
+    <div class="absolute top-48 left-[25%] text-orange-400 hidden lg:block opacity-25">
+      <iconify-icon icon="solar:paw-linear" class="text-[3rem] transform -rotate-12"></iconify-icon>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="relative z-20 w-full max-w-[85rem] mx-auto px-6 flex flex-col lg:flex-row justify-center items-end gap-8">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl w-full lg:w-80 border border-slate-200 shadow-2xl shadow-slate-200/50 transform lg:-rotate-3 lg:translate-y-12 hover:-translate-y-2 transition-all duration-500 overflow-hidden flex flex-col group">
+        <div class="bg-slate-50 border-b border-slate-100 px-5 py-3.5 flex gap-1.5 items-center">
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <span class="ml-auto text-xs text-slate-400 font-medium tracking-tight">
+            permits.plancat.io
+          </span>
+        </div>
+        <div class="p-8 flex-grow">
+          <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center mb-6 text-orange-500 group-hover:scale-110 transition-transform duration-500">
+            <iconify-icon icon="solar:bolt-linear" class="text-2xl"></iconify-icon>
+          </div>
+          <h3 class="text-2xl font-medium tracking-tight text-slate-900 mb-3">
+            10x Faster
+          </h3>
+          <p class="text-base text-slate-600 font-normal leading-relaxed">
+            Built for permit techs and reviewers to process applications in
+            record time.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 (Center, featured with New Illustration) -->
+      <div class="bg-white rounded-3xl w-full lg:w-[32rem] border border-orange-100 shadow-2xl shadow-orange-500/10 transform lg:-translate-y-4 hover:-translate-y-6 transition-all duration-500 overflow-hidden flex flex-col group z-30 relative">
+        <div class="absolute -right-4 top-12 bg-slate-900 text-white text-xs font-medium px-4 py-2 rounded-full shadow-lg transform rotate-12 z-40 hidden lg:block">
+          Full Mobility
+        </div>
+
+        <div class="bg-orange-50/50 border-b border-orange-100 px-5 py-3.5 flex gap-1.5 items-center">
+          <div class="w-2.5 h-2.5 rounded-full bg-orange-400/50"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-orange-400/50"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-orange-400/50"></div>
+          <span class="ml-auto text-xs text-orange-400 font-medium tracking-tight">
+            sync.plancat.io
+          </span>
+        </div>
+
+        <div class="p-0 flex flex-col items-center">
+          <!-- Connectivity Illustration -->
+          <div class="w-full h-64 relative bg-[#FCFCFA] overflow-hidden flex items-center justify-center">
+            <!-- Concentric Rings -->
+            <div class="absolute w-[20rem] h-[20rem] border border-orange-400 rounded-full animate-[pulse_4s_ease-in-out_infinite]"></div>
+            <div class="absolute w-[30rem] h-[30rem] border border-orange-200 rounded-full"></div>
+            <div class="absolute w-[40rem] h-[40rem] border border-orange-100/100 rounded-full"></div>
+
+            <!-- Devices -->
+            <div class="relative flex items-end justify-center gap-6 mt-12">
+              <!-- Laptop Mockup -->
+              <div class="hidden sm:block w-48 h-32 bg-slate-100 rounded-lg border-4 border-slate-800 shadow-2xl relative overflow-hidden transform -rotate-1 group-hover:rotate-0 transition-transform duration-700">
+                <div class="w-full h-4 bg-slate-200 flex items-center px-2 gap-1">
+                  <div class="w-1 h-1 rounded-full bg-slate-600"></div>
+                  <div class="w-1 h-1 rounded-full bg-slate-600"></div>
+                </div>
+                <div class="p-2 space-y-2">
+                  <div class="w-full h-1.5 bg-slate-300 rounded-full"></div>
+                  <div class="w-2/3 h-1.5 bg-slate-300 rounded-full"></div>
+                  <div class="grid grid-cols-2 gap-2 mt-4">
+                    <div class="h-8 bg-orange-500/20 rounded-md border border-orange-500/30"></div>
+                    <div class="h-8 bg-slate-300 rounded-md"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone Mockup (Center) -->
+              <div class="w-24 h-44 bg-slate-900 rounded-[2rem] border-4 border-slate-800 shadow-2xl relative overflow-hidden z-10 transform hover:scale-105 transition-transform duration-500 flex flex-col">
+                <!-- Screen Background -->
+                <div class="absolute inset-0 bg-slate-50"></div>
+
+                <!-- Notch -->
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-5.5 bg-slate-900 rounded-b-xl z-20 flex justify-center items-end pb-1 gap-1">
+                  <div class="w-1 h-1 rounded-full bg-slate-800"></div>
+                  <div class="w-2 h-1 rounded-full bg-slate-800"></div>
+                </div>
+
+                <!-- Screen Content (layered over bg) -->
+                <div class="relative z- flex-1 flex flex-col w-full h-full">
+                  <!-- Body content -->
+                  <div class="flex-1 px-2 mt-8 space-y-1.5">
+                    <!-- Title -->
+                    <div class="w-12 h-1.5 bg-slate-300 rounded-full mb-2"></div>
+
+                    <!-- List Item 1 -->
+                    <div class="w-full bg-white border border-slate-200 rounded-lg p-1.5 flex gap-1.5 shadow-sm">
+                      <div class="w-4 h-4 rounded-md bg-green-100 flex items-center justify-center flex-shrink-0">
+                        <iconify-icon icon="solar:check-read-linear" class="text-[10px] text-green-600"></iconify-icon>
+                      </div>
+                      <div class="flex flex-col gap-0.5 flex-1 justify-center">
+                        <div class="w-full h-1 bg-slate-300 rounded-full"></div>
+                        <div class="w-2/3 h-1 bg-slate-200 rounded-full"></div>
+                      </div>
+                    </div>
+
+                    <!-- List Item 2 -->
+                    <div class="w-full bg-white border border-slate-200 rounded-lg p-1.5 flex gap-1.5 shadow-sm">
+                      <div class="w-4 h-4 rounded-md bg-orange-100 flex items-center justify-center flex-shrink-0">
+                        <iconify-icon icon="solar:clock-circle-linear" class="text-[10px] text-orange-600"></iconify-icon>
+                      </div>
+                      <div class="flex flex-col gap-0.5 flex-1 justify-center">
+                        <div class="w-full h-1 bg-slate-300 rounded-full"></div>
+                        <div class="w-1/2 h-1 bg-slate-200 rounded-full"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Bottom Navigation -->
+                  <div class="h-7 bg-white border-t border-slate-200 flex justify-around items-center px-2 pb-1 relative mt-auto">
+                    <iconify-icon icon="solar:widget-linear" class="text-[10px] text-slate-400"></iconify-icon>
+                    <iconify-icon icon="solar:user-linear" class="text-[10px] text-slate-400"></iconify-icon>
+
+                    <!-- Home Indicator -->
+                    <div class="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-slate-300 rounded-full"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Pills/Badges -->
+              <div class="absolute -top-6 -right-2 bg-white px-3 py-1.5 rounded-full border border-slate-100 shadow-lg flex items-center gap-2 transform rotate-6 animate-bounce">
+                <div class="w-4 h-4 bg-green-500 rounded-full flex items-center justify-center">
+                  <iconify-icon icon="solar:check-read-linear" class="text-[10px] text-white"></iconify-icon>
+                </div>
+                <span class="text-[10px] font-medium text-slate-600">
+                  Synced
+                </span>
+              </div>
+
+              <div class="absolute top-12 -left-8 bg-white px-3 py-1.5 rounded-xl border border-slate-100 shadow-lg flex flex-col gap-1 transform -rotate-12">
+                <span class="text-[10px] text-slate-400 font-medium">
+                  Parcel #0294
+                </span>
+                <div class="w-12 h-1 bg-orange-200 rounded-full"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-10 pb-10 pt-6 text-center">
+            <h3 class="text-3xl font-medium tracking-tight text-slate-900 mb-4">
+              One-Stop Shop For Parcel Records
+            </h3>
+            <p class="text-lg text-slate-600 font-normal leading-relaxed">
+              Connect permits, inspections, and enforcement to the real world.
+              Access histories on desktop or in the field — all synced in
+              real-time.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl w-full lg:w-80 border border-slate-200 shadow-2xl shadow-slate-200/50 transform lg:rotate-3 lg:translate-y-8 hover:-translate-y-2 transition-all duration-500 overflow-hidden flex flex-col group">
+        <div class="bg-slate-50 border-b border-slate-100 px-5 py-3.5 flex gap-1.5 items-center">
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+          <span class="ml-auto text-xs text-slate-400 font-medium tracking-tight">
+            data.plancat.io
+          </span>
+        </div>
+        <div class="p-8 flex-grow">
+          <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center mb-6 text-orange-500 group-hover:scale-110 transition-transform duration-500">
+            <iconify-icon icon="solar:restart-linear" class="text-2xl"></iconify-icon>
+          </div>
+          <h3 class="text-2xl font-medium tracking-tight text-slate-900 mb-3">
+            Painless Migration
+          </h3>
+          <p class="text-base text-slate-600 font-normal leading-relaxed">
+            We handle decades of historical data from older vendors securely
+            with zero downtime.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why We Exist Section -->
+  <div class="bg-white w-full relative z-10 flex flex-col items-center">
+      <section class="w-full pt-16 md:pt-24 pb-24 md:pb-32 px-6 md:px-12 max-w-[90rem] mx-auto border-b border-slate-100">
+          
+          <!-- Centered Header -->
+          <div class="flex flex-col items-center text-center mb-16 md:mb-20">
+              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-50 border border-orange-100 text-orange-600 font-normal text-sm mb-8 shadow-sm">
+                  <iconify-icon icon="solar:hand-shake-linear" class="text-base"></iconify-icon>
+                  Why we exist
+              </div>
+              
+              <h2 class="text-5xl md:text-6xl font-medium tracking-tighter leading-tight text-slate-900 max-w-4xl mb-6">
+                  Government work is hard. <br class="hidden md:block">
+                  <span class="text-orange-500">Your software shouldn’t be.</span>
+              </h2>
+              
+              <p class="text-xl md:text-2xl text-slate-600 font-normal leading-relaxed max-w-3xl">
+                  Stop fighting disconnected records and slow screens. PlanCat delivers clear workflows and a modern experience for your entire team.
+              </p>
+          </div>
+
+          <!-- Wide Grid matching the card style above -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-[85rem] mx-auto">
+              
+              <!-- Benefit 1 -->
+              <div class="bg-white p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+                  <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 text-orange-500">
+                      <iconify-icon icon="solar:clock-circle-linear" class="text-3xl"></iconify-icon>
+                  </div>
+                  <h3 class="text-3xl font-medium tracking-tight text-slate-900 mb-4">Streamline Workflows</h3>
+                  <p class="text-base text-slate-600 font-normal leading-relaxed flex-grow">Fewer clicks, fewer handoffs, and automated status updates keep your applications moving swiftly.</p>
+              </div>
+
+              <!-- Benefit 2 -->
+              <div class="bg-white p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+                  <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 text-orange-500">
+                      <iconify-icon icon="solar:clipboard-check-linear" class="text-3xl"></iconify-icon>
+                  </div>
+                  <h3 class="text-3xl font-medium tracking-tight text-slate-900 mb-4">Public Transparency</h3>
+                  <p class="text-base text-slate-600 font-normal leading-relaxed flex-grow">Every action is tracked, and every decision is securely documented for complete transparency.</p>
+              </div>
+
+              <!-- Benefit 3 (Roles / Tags) -->
+              <div class="bg-slate-50 p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+                  <div class="w-14 h-14 bg-white border border-slate-200 rounded-2xl flex items-center justify-center mb-6 text-orange-500">
+                      <iconify-icon icon="solar:users-group-two-rounded-linear" class="text-3xl"></iconify-icon>
+                  </div>
+                  <h3 class="text-3xl font-medium tracking-tight text-slate-900 mb-4">Unify Your Team</h3>
+                  <p class="text-base text-slate-600 font-normal leading-relaxed mb-6">Designed for the reality of government work, connecting every department seamlessly.</p>
+                  
+                  <div class="flex flex-wrap gap-2 mt-auto">
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Permit Techs</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Planning</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Inspectors</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Code Enforcement</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Building</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 font-medium tracking-tight">Public Works</span>
+                  </div>
+              </div>
+
+          </div>
+      </section>
+  </div>
+
+  <!-- Feature Deep Dives Section -->
+  <section class="w-full py-24 bg-[#FCFCFA] relative z-10">
+      <div class="max-w-[85rem] mx-auto px-6 md:px-12 flex flex-col gap-32">
+          
+          <!-- Feature 1: Applicant Portal -->
+          <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+              <div class="lg:w-1/2">
+                  <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-50 border border-orange-100 text-orange-600 font-normal text-sm mb-6 shadow-sm">
+                      <iconify-icon icon="solar:home-smile-linear" class="text-base"></iconify-icon>
+                      Applicant Portal
+                  </div>
+                  <h2 class="text-4xl md:text-5xl font-medium tracking-tight text-slate-900 mb-6 leading-tight">
+                      A front door your community will actually love
+                  </h2>
+                  <p class="text-lg text-slate-600 font-normal leading-relaxed mb-8">
+                      Replace confusing PDFs and counter visits with an intuitive online portal. Applicants can apply, pay, and check status 24/7 from any device without calling the office.
+                  </p>
+                  <ul class="flex flex-col gap-5">
+                      <li class="flex items-start gap-3 text-slate-700">
+                          <iconify-icon icon="solar:check-circle-linear" class="text-orange-500 text-2xl mt-0.5 shrink-0"></iconify-icon>
+                          <span class="text-base"><strong class="font-medium text-slate-900">Mobile-first design</strong> ensures total accessibility for contractors and homeowners alike.</span>
+                      </li>
+                      <li class="flex items-start gap-3 text-slate-700">
+                          <iconify-icon icon="solar:check-circle-linear" class="text-orange-500 text-2xl mt-0.5 shrink-0"></iconify-icon>
+                          <span class="text-base"><strong class="font-medium text-slate-900">Integrated payments</strong> powered by seamless and secure municipal gateways.</span>
+                      </li>
+                  </ul>
+              </div>
+              <!-- Mockup Window -->
+              <div class="lg:w-1/2 w-full">
+                  <div class="bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 p-2 overflow-hidden transform transition-transform hover:-translate-y-2 duration-500">
+                      <div class="bg-slate-50 rounded-xl border border-slate-100 h-[22rem] flex flex-col relative overflow-hidden">
+                           <div class="h-14 border-b border-slate-200 flex items-center px-4 gap-4 bg-white">
+                              <div class="w-32 h-3 bg-slate-200 rounded-full"></div>
+                              <div class="w-9 h-9 rounded-full bg-orange-50 border border-orange-100 ml-auto flex items-center justify-center text-orange-500">
+                                  <iconify-icon icon="solar:user-linear" class="text-lg"></iconify-icon>
+                              </div>
+                           </div>
+                           <div class="p-6 flex flex-col gap-4">
+                              <div class="w-1/3 h-5 bg-slate-800 rounded-md mb-2"></div>
+                              <div class="w-full bg-white p-4 rounded-xl border border-slate-200 flex justify-between items-center shadow-sm">
+                                  <div class="flex flex-col gap-2.5">
+                                      <div class="w-36 h-4 bg-slate-800 rounded-md"></div>
+                                      <div class="w-24 h-3 bg-slate-400 rounded-md"></div>
+                                  </div>
+                                  <div class="px-3 py-1.5 rounded-full bg-green-50 text-green-700 border border-green-200 text-xs font-medium tracking-tight">Approved</div>
+                              </div>
+                              <div class="w-full bg-white p-4 rounded-xl border border-slate-200 flex justify-between items-center shadow-sm opacity-60">
+                                  <div class="flex flex-col gap-2.5">
+                                      <div class="w-48 h-4 bg-slate-800 rounded-md"></div>
+                                      <div class="w-20 h-3 bg-slate-400 rounded-md"></div>
+                                  </div>
+                                  <div class="px-3 py-1.5 rounded-full bg-orange-50 text-orange-700 border border-orange-200 text-xs font-medium tracking-tight">In Review</div>
+                              </div>
+                           </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Feature 2: Smart Workflows (Reversed layout with newly requested dashboard mockup) -->
+          <div class="flex flex-col-reverse lg:flex-row items-center gap-16 lg:gap-24">
+              <!-- New Mockup Window: Split Pane for Speed/Context -->
+              <div class="lg:w-1/2 w-full">
+                  <div class="bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 p-2 overflow-hidden transform transition-transform hover:-translate-y-2 duration-500">
+                      <div class="bg-white rounded-xl border border-slate-200 h-[22rem] flex flex-col relative overflow-hidden">
+                           
+                           <!-- Top App Bar -->
+                           <div class="h-12 border-b border-slate-200 bg-white flex items-center px-4 justify-between z-10">
+                              <div class="flex items-center gap-3">
+                                  <div class="w-8 h-8 rounded-lg bg-orange-50 border border-orange-100 flex items-center justify-center text-orange-600">
+                                      <iconify-icon icon="solar:document-text-linear" class="text-lg"></iconify-icon>
+                                  </div>
+                                  <div class="flex flex-col gap-1.5">
+                                      <div class="w-32 h-2 bg-slate-800 rounded-full"></div>
+                                      <div class="w-20 h-1.5 bg-slate-400 rounded-full"></div>
+                                  </div>
+                              </div>
+                              
+                              <!-- Keyboard Shortcut Hint -->
+                              <div class="hidden sm:flex items-center gap-1 bg-slate-50 border border-slate-200 px-2 py-1 rounded-md text-[10px] text-slate-500 font-medium tracking-tight">
+                                  <span class="bg-white px-1 border border-slate-200 rounded shadow-sm text-[9px]">⌘</span>
+                                  <span class="bg-white px-1 border border-slate-200 rounded shadow-sm text-[9px]">Enter</span>
+                                  <span class="ml-1">Approve</span>
+                              </div>
+                           </div>
+
+                           <!-- Split Pane Content -->
+                           <div class="flex flex-1 overflow-hidden bg-slate-50/50">
+                               
+                               <!-- Document / Map View (Left) -->
+                               <div class="flex-1 p-4 flex flex-col relative border-r border-slate-200">
+                                   <!-- Floating badge -->
+                                   <div class="absolute top-4 right-4 bg-white px-2 py-1.5 rounded-lg shadow-sm border border-slate-200 flex items-center gap-1.5 z-20">
+                                       <div class="w-4 h-4 bg-orange-100 rounded flex items-center justify-center">
+                                           <iconify-icon icon="solar:routing-2-linear" class="text-[10px] text-orange-600"></iconify-icon>
+                                       </div>
+                                       <span class="text-[9px] font-medium text-slate-600 tracking-tight">Auto-routed</span>
+                                   </div>
+                                   
+                                   <!-- Fake Doc Body -->
+                                   <div class="flex flex-col gap-2.5 mb-3 w-3/4">
+                                       <div class="w-24 h-3 bg-slate-300 rounded-full"></div>
+                                       <div class="w-full h-1.5 bg-slate-200 rounded-full"></div>
+                                       <div class="w-5/6 h-1.5 bg-slate-200 rounded-full"></div>
+                                   </div>
+                                   
+                                   <!-- Map/Parcel Representation -->
+                                   <div class="w-full flex-1 bg-white border border-slate-200 rounded-xl p-3 relative overflow-hidden flex items-center justify-center shadow-sm">
+                                      <div class="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:1rem_1rem] opacity-40"></div>
+                                      <div class="relative w-full h-full bg-blue-50/80 border-2 border-blue-200 rounded-lg flex items-center justify-center">
+                                          <iconify-icon icon="solar:map-linear" class="text-3xl text-blue-300"></iconify-icon>
+                                          
+                                          <!-- Highlighted Parcel Area -->
+                                          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-12 bg-orange-400/20 border border-orange-500 rounded"></div>
+                                      </div>
+                                   </div>
+                               </div>
+
+                               <!-- Context Sidebar (Right) -->
+                               <div class="w-2/5 bg-white flex flex-col z-10">
+                                   <!-- Sub-tabs -->
+                                   <div class="flex border-b border-slate-100">
+                                       <div class="flex-1 py-2.5 text-center border-b-2 border-orange-500 text-[10px] font-medium text-slate-900 tracking-tight bg-slate-50/50">Rules</div>
+                                       <div class="flex-1 py-2.5 text-center text-[10px] font-medium text-slate-400 tracking-tight border-b-2 border-transparent hover:text-slate-600 cursor-pointer transition-colors">History</div>
+                                   </div>
+                                   
+                                   <!-- Sidebar Content / Checklist -->
+                                   <div class="p-3.5 flex flex-col gap-3.5">
+                                       <div class="text-[10px] font-medium text-slate-400 tracking-tight mb-1">Zoning Checks</div>
+                                       
+                                       <!-- Item 1 -->
+                                       <div class="flex items-start gap-2.5 bg-slate-50 p-2 rounded-lg border border-slate-100">
+                                           <div class="w-3.5 h-3.5 rounded bg-green-100 flex items-center justify-center shrink-0 mt-0.5">
+                                               <iconify-icon icon="solar:check-read-linear" class="text-[10px] text-green-600"></iconify-icon>
+                                           </div>
+                                           <div class="flex flex-col gap-1.5 w-full pt-1">
+                                               <div class="w-full h-1.5 bg-slate-700 rounded-full"></div>
+                                               <div class="w-2/3 h-1.5 bg-slate-300 rounded-full"></div>
+                                           </div>
+                                       </div>
+                                       
+                                       <!-- Item 2 -->
+                                       <div class="flex items-start gap-2.5 bg-slate-50 p-2 rounded-lg border border-slate-100">
+                                           <div class="w-3.5 h-3.5 rounded bg-green-100 flex items-center justify-center shrink-0 mt-0.5">
+                                               <iconify-icon icon="solar:check-read-linear" class="text-[10px] text-green-600"></iconify-icon>
+                                           </div>
+                                           <div class="flex flex-col gap-1.5 w-full pt-1">
+                                               <div class="w-5/6 h-1.5 bg-slate-700 rounded-full"></div>
+                                               <div class="w-1/2 h-1.5 bg-slate-300 rounded-full"></div>
+                                           </div>
+                                       </div>
+                                       
+                                       <!-- Item 3 (Pending) -->
+                                       <div class="flex items-start gap-2.5 p-2">
+                                           <div class="w-3.5 h-3.5 rounded border border-slate-200 flex items-center justify-center shrink-0 mt-0.5 bg-white"></div>
+                                           <div class="flex flex-col gap-1.5 w-full pt-1 opacity-60">
+                                               <div class="w-full h-1.5 bg-slate-400 rounded-full"></div>
+                                               <div class="w-3/4 h-1.5 bg-slate-200 rounded-full"></div>
+                                           </div>
+                                       </div>
+                                   </div>
+                               </div>
+                           </div>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Text -->
+              <div class="lg:w-1/2">
+                  <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-slate-700 font-normal text-sm mb-6 shadow-sm">
+                      <iconify-icon icon="solar:command-linear" class="text-base"></iconify-icon>
+                      Smart Workflows
+                  </div>
+                  <h2 class="text-4xl md:text-5xl font-medium tracking-tight text-slate-900 mb-6 leading-tight">
+                      Built for speed, <br>designed for focus
+                  </h2>
+                  <p class="text-lg text-slate-600 font-normal leading-relaxed mb-8">
+                      No more clicking through a dozen tabs to review and approve a simple permit. PlanCat brings all necessary context—documents, zoning rules, and parcel history—into a single, blazing-fast view.
+                  </p>
+                  <ul class="flex flex-col gap-5">
+                      <li class="flex items-start gap-3 text-slate-700">
+                          <iconify-icon icon="solar:check-circle-linear" class="text-orange-500 text-2xl mt-0.5 shrink-0"></iconify-icon>
+                          <span class="text-base"><strong class="font-medium text-slate-900">Keyboard shortcuts</strong> for power users drastically reduce review times.</span>
+                      </li>
+                      <li class="flex items-start gap-3 text-slate-700">
+                          <iconify-icon icon="solar:check-circle-linear" class="text-orange-500 text-2xl mt-0.5 shrink-0"></iconify-icon>
+                          <span class="text-base"><strong class="font-medium text-slate-900">Automated routing</strong> ensures files go to the right desk, at the right time.</span>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+
+      </div>
+  </section>
+
+  <!-- Bottom CTA Section -->
+  <section class="w-full py-24 px-6 relative z-10 bg-[#FCFCFA]">
+      <div class="max-w-[85rem] mx-auto bg-slate-900 rounded-3xl overflow-hidden relative shadow-2xl border border-slate-800">
+          <!-- Background Decoration -->
+          <div class="absolute top-0 right-0 w-[40rem] h-[40rem] bg-orange-500/20 rounded-full blur-3xl transform translate-x-1/3 -translate-y-1/3 pointer-events-none"></div>
+          
+          <div class="px-8 py-20 md:p-24 flex flex-col md:flex-row items-center justify-between relative z-10 gap-12">
+              <div class="text-left max-w-2xl text-center md:text-left">
+                  <h2 class="text-4xl md:text-5xl font-medium tracking-tight text-white mb-6 leading-tight">
+                      Ready to leave legacy software behind?
+                  </h2>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto shrink-0 justify-center">
+                  <a href="mailto:zach@plancat.io" class="px-8 py-4 rounded-full bg-orange-500 text-white font-medium text-lg hover:bg-orange-600 transition-all shadow-lg shadow-orange-500/20 flex justify-center items-center gap-2 cursor-pointer whitespace-nowrap">
+                      Schedule a Demo
+                  </a>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-slate-200 bg-[#FCFCFA] pt-20 pb-10 px-6 md:px-12 relative z-10">
+      <div class="max-w-[85rem] mx-auto flex flex-col">
+          <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 lg:gap-12 mb-16">
+              <!-- Branding Col -->
+              <div class="col-span-2 lg:col-span-2">
+                  <!-- Cat Logo for Footer -->
+                  <div class="mb-6 flex items-center gap-2.5 text-slate-900 group cursor-pointer w-fit">
+                    <div class="flex items-center">
+                      <img src="plancat-logo.png" alt="PlanCat Logo" class="h-10 w-auto">
+                    </div>
+                    <span class="text-2xl font-medium tracking-tight">PlanCat</span>
+                  </div>
+                  
+                  <p class="text-slate-500 text-sm font-normal max-w-xs leading-relaxed mb-6">
+                      Modern cloud software for permitting, inspections, and local government planning. Built to serve those who serve the public.
+                  </p>
+                  <div class="flex gap-4 text-slate-400">
+                      <a href="mailto:zach@plancat.io" class="hover:text-orange-500 transition-colors bg-white border border-slate-200 p-2 rounded-full shadow-sm flex items-center justify-center">
+                          <iconify-icon icon="solar:letter-linear" class="text-xl"></iconify-icon>
+                      </a>
+                      <span class="hover:text-orange-500 transition-colors bg-white border border-slate-200 p-2 rounded-full shadow-sm flex items-center justify-center">
+                          <iconify-icon icon="solar:global-linear" class="text-xl"></iconify-icon>
+                      </span>
+                  </div>
+              </div>
+          </div>
+          
+          <div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-400 font-normal">
+              <div>© 2026 PlanCat Inc. All rights reserved.</div>
+              <div class="flex gap-6">
+                  <span href="#" class="hover:text-slate-600 transition-colors">Privacy Policy</span>
+                  <span href="#" class="hover:text-slate-600 transition-colors">Terms of Service</span>
+                  <span href="#" class="hover:text-slate-600 transition-colors">Security</span>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+</body></html>
